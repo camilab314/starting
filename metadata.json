@@ -1,0 +1,5 @@
+{
+  "name": "StarBlender Phonics",
+  "description": "A space-themed Jolly Phonics blending app for kids to practice sounding out and merging words.",
+  "requestFramePermissions": ["microphone"]
+}
